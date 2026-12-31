@@ -1,0 +1,15 @@
+:root{--night:#0c1426;--gold:#d9b57c;--cream:#f8efdf;box-sizing:border-box;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px);color-scheme:dark}
+*{box-sizing:inherit;margin:0}
+body{background:var(--night);color:var(--cream);font:400 1rem/1.7 Manrope,system-ui,sans-serif;text-align:center;overflow-x:hidden}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+section{position:relative;padding:2.5rem 1.25rem}
+#hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.5rem}
+h1{font:600 clamp(1.4rem,7vw,2.2rem) Manrope,system-ui,sans-serif;color:var(--gold)}
+#year{font-weight:800;font-size:clamp(6rem,34vw,14rem);line-height:1.05;letter-spacing:-.04em;background:linear-gradient(#efd3a0,#a88a63);-webkit-background-clip:text;background-clip:text;color:transparent}
+a{position:relative;z-index:1;margin-top:3rem;background:var(--gold);color:var(--night);font-weight:800;text-decoration:none;border-radius:99px;padding:.8rem 1.6rem}
+a:focus-visible{outline:3px solid var(--cream);outline-offset:3px}
+h2{color:var(--gold);font-size:1.6rem;margin-bottom:1rem}
+p{max-width:30rem;margin:0 auto 1rem}
+.photos{display:grid;gap:1.5rem;max-width:22rem;margin:auto}
+figure{background:var(--cream);color:var(--night);padding:.6rem .6rem .8rem;border-radius:6px;font-weight:600}
+figure img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;margin-bottom:.5rem}
